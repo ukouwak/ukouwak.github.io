@@ -1,6 +1,25 @@
 ---
 layout: compress
 ---
+{% if site.maintenance %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Temporarily Unavailable</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 20vh 1rem; color: #333; }
+    h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <h1>404</h1>
+  <p>This website is temporarily unavailable.</p>
+</body>
+</html>
+{% else %}
 
 {% include base_path %}
 
@@ -29,3 +48,5 @@ layout: compress
 
   </body>
 </html>
+
+{% endif %}

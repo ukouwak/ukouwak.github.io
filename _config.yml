@@ -4,6 +4,7 @@ description: "Associate Professor, Political Science, University of Uyo"
 url: "https://ukouwak.com.ng"
 baseurl: ""
 repository: "ukouwak/ukouwak.github.io"
+maintenance: true
 
 author:
   name: "Uko Uwak"
